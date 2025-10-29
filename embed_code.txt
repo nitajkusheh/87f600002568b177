@@ -1,0 +1,8 @@
+Video URL:
+https://nitajkusheh.github.io/player/?list=https://raw.githubusercontent.com/nitajkusheh/87f600002568b177/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://nitajkusheh.github.io/player/?list=https://raw.githubusercontent.com/nitajkusheh/87f600002568b177/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/ZzVLQWpG/Toonworld4all-Pokemon-S16-E05-Team-Eevee-and-the-Pokemon-rescue-squad-720p-HEVC-10bit-JIO-WEB-DL-Mul.jpg
